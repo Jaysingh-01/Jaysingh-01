@@ -1,8 +1,8 @@
-<h1 align="center">Hi, I'm Jay Singh</h1>
+﻿<h1 align="center">Hi, I'm Jay Singh</h1>
 <h3 align="center">Data Analyst · Python Developer · Final-year B.Tech CSE</h3>
 
 <p align="center">
-  <a href="https://jaysingh-01.github.io"><img src="https://img.shields.io/badge/Portfolio-jaysingh--01.github.io-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/jay-singh-02a26a326/"><img src="https://img.shields.io/badge/LinkedIn-Jay%20Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/Location-India-0F172A?style=for-the-badge&logo=googlemaps&logoColor=white" alt="India">
   <img src="https://img.shields.io/badge/Open%20to-Data%20Analyst%20%26%20Python%20roles-16A34A?style=for-the-badge" alt="Open to work">
 </p>
@@ -28,11 +28,6 @@ An ETL pipeline cleans raw CSV files into a SQLite star schema. KPI logic is cov
 Calibrated logistic-regression model on a symptom survey, evaluated with 5-fold cross-validation and bootstrap confidence intervals (ROC-AUC 0.94). The Streamlit app shows the model card and prevalence-adjusted predictive values next to every prediction.
 
 `Python` `scikit-learn` `Streamlit` `Docker` `pytest`
-
-#### [Portfolio website](https://github.com/Jaysingh-01/Jaysingh-01.github.io)
-Personal portfolio hosted on GitHub Pages.
-
-`HTML` `CSS` `JavaScript`
 
 ### Tech stack
 
